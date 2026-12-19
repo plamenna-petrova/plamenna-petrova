@@ -73,9 +73,3 @@ Academic Award of VTU · Applicability Award (×2) · Special Award of the Dean 
 ![](https://github-readme-stats.vercel.app/api?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 ![](https://github-readme-streak-stats.herokuapp.com/?user=plamenna-petrova&theme=tokyonight&hide_border=true)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-## 🔝 Top contributed repos
-
-![](https://github-contributor-stats.vercel.app/api?username=plamenna-petrova&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
