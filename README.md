@@ -2,7 +2,7 @@
 
 **Full-Stack Software & AI Developer · PhD Student in Informatics**
 
-I design and build modern software end to end — from .NET back-ends and distributed architectures to web front-ends and AI-assisted solutions. My doctoral research at the St. Cyril and St. Methodius University of Veliko Tarnovo explores a hybrid content management system with microservices and micro-frontends for multichannel content delivery.
+Software developer and researcher from Veliko Tarnovo, Bulgaria. I work across the whole stack — distributed .NET services, modern web front-ends and AI-assisted tooling — and as a doctoral candidate at the St. Cyril and St. Methodius University I investigate how microservices and micro-frontends can come together in a hybrid CMS that delivers content across multiple channels.
 
 ## 👩‍💻 What I do
 
@@ -16,7 +16,7 @@ I design and build modern software end to end — from .NET back-ends and distri
 - **Ontology-Driven AI-Assisted Passportization of Learning Artifacts in a CMS-Based Inclusive Educational Ecosystem** — 29th Int. Conference on Interactive Collaborative Learning (ICL 2026), Springer LNNS — in press · [Proceedings](https://icl-conference.org/proceedings/ICL2026_CollectedPapers)
 - **Identity and Access Management with IdentityServer in a Microservice-Based Content Management System Prototype** — Annual University Scientific Conference 2026, Vasil Levski National Military University
 - **An Inclusive Digital Learning Platform: Leveraging WordPress and Next.js in a Hybrid CMS Approach to Provide Accessibility and Enhanced User Experience** — ICL 2025, Lecture Notes in Networks and Systems, Vol. 1849, Springer, pp. 78–89 · [DOI: 10.1007/978-3-032-18891-5_7](https://doi.org/10.1007/978-3-032-18891-5_7)
-- **Multimodal Strategies for STEM/STEAM Education: Analysis of an Inclusive WordPress-Based Progressive Web Application** — Innovative STEM Education, Vol. 7, IMI–BAS, pp. 61–90 · [DOI: 10.55630/STEM.2025.0706](https://doi.org/10.55630/STEM.2025.0706) · [PDF](http://www.math.bas.bg/vt/stemedu/books/07/STEM.2025.0706.pdf)
+- **Multimodal Strategies for STEM/STEAM Education: Analysis of an Inclusive WordPress-Based Progressive Web Application** — Innovative STEM Education, Vol. 7, IMI–BAS, pp. 61–90 · [DOI: 10.55630/STEM.2025.0706](https://doi.org/10.55630/STEM.2025.0706)
 - **Designing Inclusive Web Interfaces: A Standards-Compliant Accessibility Menu Widget for Assistive User Experience in Front-End Applications** — Innovative STEM Education, Vol. 7, IMI–BAS, pp. 185–200 · [DOI: 10.55630/STEM.2025.0716](https://doi.org/10.55630/STEM.2025.0716)
 
 ➡️ All publications, conference talks and awards are on the [research page of my portfolio](https://pvpetrova-personal-portfolio.vercel.app/en/research).
