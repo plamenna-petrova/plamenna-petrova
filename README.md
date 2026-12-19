@@ -1,4 +1,4 @@
-# Hi, I'm Plamenna Petrova ✨
+# Hi, I'm Plamenna Petrova 💻✨
 
 **Full-Stack Software & AI Developer · PhD Student in Informatics**
 
@@ -56,7 +56,7 @@ Academic Award of VTU · Applicability Award (×2) · Special Award of the Dean 
 
 ---
 
-## 💻 Tech stack
+## 🛠️ Tech stack
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge) ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
@@ -73,12 +73,6 @@ Academic Award of VTU · Applicability Award (×2) · Special Award of the Dean 
 ![](https://github-readme-stats.vercel.app/api?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 ![](https://github-readme-streak-stats.herokuapp.com/?user=plamenna-petrova&theme=tokyonight&hide_border=true)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-## 🏆 GitHub trophies
-
-![](https://github-profile-trophy.vercel.app/?username=plamenna-petrova&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
