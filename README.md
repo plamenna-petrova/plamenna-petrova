@@ -1,0 +1,42 @@
+# Hi, I'm Plamenna Petrova 👋
+
+**Full-Stack Software & AI Developer · PhD Student in Informatics**
+
+I design and build modern software end to end — from .NET back-ends and distributed architectures to web front-ends and AI-assisted solutions. My doctoral research at the St. Cyril and St. Methodius University of Veliko Tarnovo explores a hybrid content management system with microservices and micro-frontends for multichannel content delivery.
+
+## 👩‍💻 What I do
+
+- 🏛️ **Software Developer** at the Directorate of Computer Systems and Technologies, VTU — building systems for the university ecosystem: document workflow, academic-staff development and project management
+- 🎓 **Honorary Lecturer** at the Faculty of Mathematics and Informatics, VTU (since 2022) — C#, Software Design Patterns, Content Management Systems, Software & Media Ergonomics
+- 🔬 **Researcher** — event-driven microservice architectures, identity and access management, ML-based observability, inclusive digital education and AI-assisted semantic passportization of learning artifacts
+
+## 📄 Selected publications
+
+- **Design, Prototyping, and Preliminary Evaluation of an Event-Driven Microservice Architecture for a Content Management System** — International Conference Automatics and Informatics (ICAI 2026), IEEE Xplore · [DOI: 10.1109/ICAI71882.2026.11821814](https://doi.org/10.1109/ICAI71882.2026.11821814)
+- **Ontology-Driven AI-Assisted Passportization of Learning Artifacts in a CMS-Based Inclusive Educational Ecosystem** — 29th Int. Conference on Interactive Collaborative Learning (ICL 2026), Springer LNNS — in press
+- **Identity and Access Management with IdentityServer in a Microservice-Based Content Management System Prototype** — Annual University Scientific Conference 2026, Vasil Levski National Military University
+- **Designing Inclusive Web Interfaces: A Standards-Compliant Accessibility Menu Widget for Assistive User Experience in Front-End Applications** — Innovative STEM Education, IMI–BAS · [DOI: 10.55630/STEM.2025.0716](https://doi.org/10.55630/STEM.2025.0716)
+
+➡️ All publications, conference talks and awards are on the [research page of my portfolio](https://pvpetrova-personal-portfolio.vercel.app/en/research).
+
+## 🏆 Awards
+
+Academic Award of VTU · Applicability Award (×2) · Special Award of the Dean — Faculty of Mathematics and Informatics, VTU
+
+## 🌐 Find me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-pvpetrova--personal--portfolio.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://pvpetrova-personal-portfolio.vercel.app)
+[![Email](https://img.shields.io/badge/Email-plamennavp%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:plamennavp@gmail.com)
+
+## 💻 Tech stack
+
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
+
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+
+![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+
+## 📊 GitHub stats
+
+![](https://github-readme-stats.vercel.app/api?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
