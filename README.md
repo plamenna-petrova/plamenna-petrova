@@ -1,4 +1,4 @@
-# Hi, I'm Plamenna Petrova 💻✨
+# Hi, I'm Plamenna Petrova 💻
 
 **Full-Stack Software & AI Developer · PhD Student in Informatics**
 
