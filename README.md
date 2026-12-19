@@ -10,6 +10,26 @@ Software developer and researcher. I work across the whole stack — distributed
 - 🎓 **Honorary Lecturer** at the Faculty of Mathematics and Informatics, VTU (since 2022) — C#, Software Design Patterns, Content Management Systems, Software & Media Ergonomics
 - 🔬 **Researcher** — event-driven microservice architectures, identity and access management, ML-based observability, inclusive digital education and AI-assisted semantic passportization of learning artifacts
 
+---
+
+## 🚀 Featured projects
+
+- 🔹 [**Rockstodons-Microservices-Application**](https://github.com/plamenna-petrova/Rockstodons-Microservices-Application): Microservice-based full-stack application — VTU Software Engineering graduation project
+- 🔹 [**NorthwindTradeSuite**](https://github.com/plamenna-petrova/NorthwindTradeSuite): A robust ASP.NET Core Web API, built with Clean Architecture and CQRS (MediatR)
+- 🔹 [**Subsogator**](https://github.com/plamenna-petrova/Subsogator): ASP.NET Core subtitles management system
+- 🔹 [**nextjs-headless-wordpress-demo**](https://github.com/plamenna-petrova/nextjs-headless-wordpress-demo): WordPress as a headless CMS behind a Next.js front-end — the hybrid approach from my research
+- 🔹 [**Medieval-Scenery-ThreeJS-Coursework**](https://github.com/plamenna-petrova/Medieval-Scenery-ThreeJS-Coursework): Interactive 3D medieval scenery in Three.js and TypeScript
+
+---
+
+## 🌱 Currently exploring
+
+- Event-driven microservice architectures for content management — CQRS, selective Event Sourcing, Sagas and transactional outboxes
+- Ontology-driven, AI-assisted semantic passportization of learning artifacts for inclusive education
+- ML-based observability and telemetry for distributed systems (Prometheus, Grafana, Kubernetes)
+
+---
+
 ## 📄 Selected publications
 
 - **Design, Prototyping, and Preliminary Evaluation of an Event-Driven Microservice Architecture for a Content Management System** — International Conference Automatics and Informatics (ICAI 2026), IEEE Xplore · [DOI: 10.1109/ICAI71882.2026.11821814](https://doi.org/10.1109/ICAI71882.2026.11821814)
@@ -21,14 +41,20 @@ Software developer and researcher. I work across the whole stack — distributed
 
 ➡️ All publications, conference talks and awards are on the [research page of my portfolio](https://pvpetrova-personal-portfolio.vercel.app/en/research).
 
+---
+
 ## 🏆 Awards
 
 Academic Award of VTU · Applicability Award (×2) · Special Award of the Dean — Faculty of Mathematics and Informatics, VTU
+
+---
 
 ## 🌐 Find me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pvpetrova--personal--portfolio.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://pvpetrova-personal-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-plamennavp%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:plamennavp@gmail.com)
+
+---
 
 ## 💻 Tech stack
 
@@ -40,8 +66,22 @@ Academic Award of VTU · Applicability Award (×2) · Special Award of the Dean 
 
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Ant Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![NG-ZORRO](https://img.shields.io/badge/NG--ZORRO-1890FF?style=for-the-badge) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-582D1D?style=for-the-badge) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Formik](https://img.shields.io/badge/Formik-172B4D?style=for-the-badge) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Less](https://img.shields.io/badge/less-2B4C80?style=for-the-badge&logo=less&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white) ![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white) ![MediatR](https://img.shields.io/badge/MediatR-2D5C9E?style=for-the-badge) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-6C2D91?style=for-the-badge) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![NUnit](https://img.shields.io/badge/NUnit-128A3E?style=for-the-badge) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge) ![Moq](https://img.shields.io/badge/Moq-8E44AD?style=for-the-badge) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white)
 
+---
+
 ## 📊 GitHub stats
 
 ![](https://github-readme-stats.vercel.app/api?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 ![](https://github-readme-streak-stats.herokuapp.com/?user=plamenna-petrova&theme=tokyonight&hide_border=true)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+---
+
+## 🏆 GitHub trophies
+
+![](https://github-profile-trophy.vercel.app/?username=plamenna-petrova&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
+
+---
+
+## 🔝 Top contributed repos
+
+![](https://github-contributor-stats.vercel.app/api?username=plamenna-petrova&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
