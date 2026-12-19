@@ -1,4 +1,4 @@
-# Hi, I'm Plamenna Petrova 👋
+# Hi, I'm Plamenna Petrova
 
 **Full-Stack Software & AI Developer · PhD Student in Informatics**
 
@@ -13,9 +13,11 @@ I design and build modern software end to end — from .NET back-ends and distri
 ## 📄 Selected publications
 
 - **Design, Prototyping, and Preliminary Evaluation of an Event-Driven Microservice Architecture for a Content Management System** — International Conference Automatics and Informatics (ICAI 2026), IEEE Xplore · [DOI: 10.1109/ICAI71882.2026.11821814](https://doi.org/10.1109/ICAI71882.2026.11821814)
-- **Ontology-Driven AI-Assisted Passportization of Learning Artifacts in a CMS-Based Inclusive Educational Ecosystem** — 29th Int. Conference on Interactive Collaborative Learning (ICL 2026), Springer LNNS — in press
+- **Ontology-Driven AI-Assisted Passportization of Learning Artifacts in a CMS-Based Inclusive Educational Ecosystem** — 29th Int. Conference on Interactive Collaborative Learning (ICL 2026), Springer LNNS — in press · [Proceedings](https://icl-conference.org/proceedings/ICL2026_CollectedPapers)
 - **Identity and Access Management with IdentityServer in a Microservice-Based Content Management System Prototype** — Annual University Scientific Conference 2026, Vasil Levski National Military University
-- **Designing Inclusive Web Interfaces: A Standards-Compliant Accessibility Menu Widget for Assistive User Experience in Front-End Applications** — Innovative STEM Education, IMI–BAS · [DOI: 10.55630/STEM.2025.0716](https://doi.org/10.55630/STEM.2025.0716)
+- **An Inclusive Digital Learning Platform: Leveraging WordPress and Next.js in a Hybrid CMS Approach to Provide Accessibility and Enhanced User Experience** — ICL 2025, Lecture Notes in Networks and Systems, Vol. 1849, Springer, pp. 78–89 · [DOI: 10.1007/978-3-032-18891-5_7](https://doi.org/10.1007/978-3-032-18891-5_7)
+- **Multimodal Strategies for STEM/STEAM Education: Analysis of an Inclusive WordPress-Based Progressive Web Application** — Innovative STEM Education, Vol. 7, IMI–BAS, pp. 61–90 · [DOI: 10.55630/STEM.2025.0706](https://doi.org/10.55630/STEM.2025.0706) · [PDF](http://www.math.bas.bg/vt/stemedu/books/07/STEM.2025.0706.pdf)
+- **Designing Inclusive Web Interfaces: A Standards-Compliant Accessibility Menu Widget for Assistive User Experience in Front-End Applications** — Innovative STEM Education, Vol. 7, IMI–BAS, pp. 185–200 · [DOI: 10.55630/STEM.2025.0716](https://doi.org/10.55630/STEM.2025.0716)
 
 ➡️ All publications, conference talks and awards are on the [research page of my portfolio](https://pvpetrova-personal-portfolio.vercel.app/en/research).
 
@@ -36,7 +38,10 @@ Academic Award of VTU · Applicability Award (×2) · Special Award of the Dean 
 
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
+![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Less](https://img.shields.io/badge/less-2B4C80?style=for-the-badge&logo=less&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white) ![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white) ![MediatR](https://img.shields.io/badge/MediatR-2D5C9E?style=for-the-badge) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-6C2D91?style=for-the-badge) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![NUnit](https://img.shields.io/badge/NUnit-128A3E?style=for-the-badge) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white)
+
 ## 📊 GitHub stats
 
-![](https://github-readme-stats.vercel.app/api?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=plamenna-petrova&theme=tokyonight&hide_border=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=plamenna-petrova&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
