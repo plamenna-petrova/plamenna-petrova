@@ -19,6 +19,9 @@ Software developer and researcher. I work across the whole stack — distributed
 - 🔹 [**Subsogator**](https://github.com/plamenna-petrova/Subsogator): ASP.NET Core subtitles management system
 - 🔹 [**nextjs-headless-wordpress-demo**](https://github.com/plamenna-petrova/nextjs-headless-wordpress-demo): WordPress as a headless CMS behind a Next.js front-end — the hybrid approach from my research
 - 🔹 [**Medieval-Scenery-ThreeJS-Coursework**](https://github.com/plamenna-petrova/Medieval-Scenery-ThreeJS-Coursework): Interactive 3D medieval scenery in Three.js and TypeScript
+- 🔹 [**SoftwareEngineeringDesignPatterns**](https://github.com/plamenna-petrova/SoftwareEngineeringDesignPatterns): GoF design patterns implemented in C#, Java, JavaScript and PHP — teaching resources
+- 🔹 [**angular-music-streaming-application**](https://github.com/plamenna-petrova/angular-music-streaming-application): Angular SPA built around reusable client-side abstractions
+- 🔹 [**IT-Jobs-Web-Crawler**](https://github.com/plamenna-petrova/IT-Jobs-Web-Crawler): Python scraper hunting for IT job posts
 
 ---
 
