@@ -15,7 +15,6 @@ Software developer and researcher. I work across the whole stack — distributed
 ## 🚀 Featured projects
 
 - 🔹 [**Rockstodons-Microservices-Application**](https://github.com/plamenna-petrova/Rockstodons-Microservices-Application): Microservice-based full-stack application — VTU Software Engineering graduation project
-- 🔹 [**NorthwindTradeSuite**](https://github.com/plamenna-petrova/NorthwindTradeSuite): A robust ASP.NET Core Web API, built with Clean Architecture and CQRS (MediatR)
 - 🔹 [**Subsogator**](https://github.com/plamenna-petrova/Subsogator): ASP.NET Core subtitles management system
 - 🔹 [**nextjs-headless-wordpress-demo**](https://github.com/plamenna-petrova/nextjs-headless-wordpress-demo): WordPress as a headless CMS behind a Next.js front-end — the hybrid approach from my research
 - 🔹 [**Medieval-Scenery-ThreeJS-Coursework**](https://github.com/plamenna-petrova/Medieval-Scenery-ThreeJS-Coursework): Interactive 3D medieval scenery in Three.js and TypeScript
